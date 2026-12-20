@@ -1,0 +1,15 @@
+{
+  "titleid": "PPSA67643",
+  "name": "CitraCore",
+  "kind": "tool",
+  "category": "utilities",
+  "description": "Console-style game library and launcher for homebrew-enabled PS5, built for DualSense navigation.",
+  "license": "LICENCE",
+  "author": "The Orange",
+  "version": "PS5",
+  "source_repo": "https://github.com/0riginal0range/CitraCore",
+  "artifact_url": "https://github.com/0riginal0range/CitraCore/releases/download/PS5/PPSA67643.zip",
+  "sha256": "46bdb0004f28bd600a475b7063549ee5b71e9ef44184d52116b2516dff2c89a1",
+  "icon_url": null,
+  "icon_member": "PPSA67643/sce_sys/icon0.png"
+}
